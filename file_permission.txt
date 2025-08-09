@@ -1,0 +1,34 @@
+Linux/Unix based file permission has 3 type,
+Read---r : to read the file -4
+Write---w : to write thr file -2
+Execute--x : to run or execute the file -1
+
+
+
+there are three groups/user by whome the file permisssion can be set:
+user(owner)
+Group(admin)
+world(public user)
+
+
+permisssion       Binary     octal
+---                000         0
+--x                001         1
+-w-                010         2
+-wx                011         3
+r--                100         4
+r-x                101         5
+rw-                110         6
+rwx                111         7
+
+
+
+example,
+
+user          rwx  111         7
+group         r-x  101         5
+public        r-x  101         5
+
+
+file permission ar jonno use kra hoy chmod()--- to set file permission
+ fileperms()-- to check file permission
